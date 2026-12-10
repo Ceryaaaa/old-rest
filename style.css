@@ -1,0 +1,243 @@
+@font-face {
+  font-family: "TinyUnicode";
+  src: url("assets/TinyUnicode.ttf") format("truetype");
+}
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "TinyUnicode", monospace;
+  background-image: url("assets/sky.png");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  image-rendering: pixelated;
+  color: #f2ece1;
+  min-height: 100vh;
+  padding-left: 430px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow-x: hidden;
+}
+
+.lmokawinat {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 430px;
+  background: rgba(20, 29, 25, 0.96);
+  border-right: 4px solid #0d1411;
+  box-shadow: inset -2px 0 0 #486658, 4px 0 14px rgba(0, 0, 0, 0.4);
+  padding: 18px 18px;
+  display: flex;
+  flex-direction: column;
+  z-index: 4;
+  overflow-y: auto;
+}
+
+.lmokawinat::-webkit-scrollbar {
+  width: 8px;
+}
+
+.lmokawinat::-webkit-scrollbar-track {
+  background: #0d1411;
+}
+
+.lmokawinat::-webkit-scrollbar-thumb {
+  background: #354d42;
+}
+
+.lmokawinat h2 {
+  background: #0d1411;
+  color: #f2ece1;
+  border-bottom: 3px solid #b54949;
+  font-size: 32px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.mokawinat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mokawin {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #1d2924;
+  border: 2px solid #354d42;
+  padding: 10px 14px;
+  min-height: 58px;
+}
+
+.mokawin:hover {
+  background: #24332d;
+  border-color: #5b806e;
+}
+
+.mokawin-tswira {
+  width: 78px;
+  height: 44px;
+  object-fit: contain;
+  cursor: grab;
+  flex-shrink: 0;
+}
+
+.mokawin span {
+  flex: 1;
+  font-size: 26px;
+  line-height: 1;
+  text-align: left;
+  color: #f2ece1;
+}
+
+.azrar {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  font-family: "TinyUnicode", monospace;
+  cursor: pointer;
+  border: 2px solid #0d1411;
+  color: #f2ece1;
+  transition: background 0.1s;
+}
+
+.zid-btn,
+.nqqes-btn {
+  width: 34px;
+  height: 34px;
+  font-size: 26px;
+  line-height: 1;
+  background: #2d4037;
+  box-shadow: inset 0 2px 0 #4f6e5f;
+}
+
+.zid-btn:hover {
+  background: #3d6b52;
+}
+
+.nqqes-btn:hover {
+  background: #8c3838;
+}
+
+.zid-btn:active,
+.nqqes-btn:active {
+  transform: translateY(1px);
+}
+
+.tahakom {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+  padding-bottom: 6px;
+}
+
+.tahakom button {
+  flex: 1;
+  height: 46px;
+  font-size: 28px;
+}
+
+#msseh-btn {
+  background: #2d4037;
+  box-shadow: inset 0 2px 0 #4f6e5f;
+}
+
+#msseh-btn:hover {
+  background: #3a5247;
+}
+
+#serve-btn {
+  background: #b54949;
+  box-shadow: inset 0 2px 0 #d46a6a;
+}
+
+#serve-btn:hover {
+  background: #c75454;
+}
+
+.tahakom button:active {
+  transform: translateY(2px);
+}
+
+.couzina {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  width: 100%;
+  padding: 10px 0 8.2vw 20px;
+  flex: 1;
+  z-index: 2;
+}
+
+.tbssil-zone {
+  width: 440px;
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: calc(24.8vw - 220px);
+}
+
+.tbssil {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  width: 100%;
+}
+
+.tbssil img {
+  height: auto;
+  margin-top: 0;
+  margin-bottom: -4px;
+  pointer-events: none;
+}
+
+.tbssil img[data-item="cheese"] {
+  margin-top: -2px;
+  margin-bottom: -21px;
+}
+
+.tbssil img[data-item="worms"] {
+  margin-top: -42px;
+  margin-bottom: -42px;
+}
+
+.tbssil img[data-item="9atoss"] {
+  margin-top: -34px;
+  margin-bottom: -18px;
+}
+.tbssil img[data-item="sock"] {
+  margin-top: 0;
+  margin-bottom: -105px;
+}
+
+.tabla-tswira {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
